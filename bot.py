@@ -3,7 +3,7 @@ from aiogram.filters import CommandStart
 from aiogram.types import Message
 import asyncio
 
-TOKEN = "BU_YERGA_BOT_TOKENINGNI_YOZ"
+TOKEN = "9003399343:AAG6wTpWmusXKRbMMA9mKm0ETnSP7vspCx8"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
